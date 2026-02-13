@@ -1,0 +1,80 @@
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 0px 0px;
+    border-bottom: 1px solid #cacaca;
+}
+
+.btn-form {
+    font-family: 'Roboto', sans-serif;
+    font-size: 11pt;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: rgb(27, 63, 192);
+    color: aliceblue;
+}
+
+form button:hover {
+    background-color: rgb(60, 91, 202);
+}
+
+form input {
+    padding: 5px;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    width: auto;
+}
+
+form div {
+    margin: 10px 10px;
+}
+
+.list-container {
+    margin: 10px;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    border-bottom: 1px solid #cacaca;
+}
+
+.del-button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 11pt;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: rgb(240, 18, 18);
+    color: aliceblue;
+    margin-left: 5px;
+}
+
+.edit-button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 11pt;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: rgb(240, 184, 18);
+    color: rgb(0, 0, 0);
+}
+
+.edit-button:hover {
+    background-color: rgb(241, 198, 69);
+}
+
+.del-button:hover {
+    background-color: rgb(243, 45, 45);
+}
+
+.btn-div {
+    padding: 0px 0px;
+}
